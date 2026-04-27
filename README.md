@@ -1,7 +1,3 @@
-This `README.md` is structured to highlight the technical focus of your repository, specifically the local inference capabilities using your RTX 4060 setup.
-
-***
-
 # TurboQuant Local Chatbot
 
 A high-performance, local chatbot implementation designed for efficient LLM inference. This repository leverages 4-bit quantization techniques to run advanced models locally, providing a private and responsive AI experience without relying on external cloud APIs.
